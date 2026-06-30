@@ -1,0 +1,19 @@
+[project]
+name = "ext2fs-py"
+version = "0.0.1"
+description = "A Tarfile-like wrapper for ext2/3/4 filesystems"
+readme = "README.md"
+authors = [
+    { name = "Peter Winlett", email = "peter@winlett.com"}
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+ext-modules = [
+    { name = "ext2fs._lib", sources = ["src/ext2fs/ext2fs_lib.c"], libraries = ["ext2fs"] }
+]
